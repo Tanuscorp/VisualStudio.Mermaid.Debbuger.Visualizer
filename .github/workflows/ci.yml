@@ -42,5 +42,6 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: vsix
+          retention-days: 7
           path: ${{ env.VSIX_PATH }}
           if-no-files-found: error
