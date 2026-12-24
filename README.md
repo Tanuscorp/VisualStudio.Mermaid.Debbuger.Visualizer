@@ -72,6 +72,8 @@ string value ──► MermaidExtractor ──► Naiad.Mermaid.Render() ──�
 
 ### Naiad (the rendering engine)
 
+The engine is a modified copy of [Naiad](https://github.com/SimonCropp/Naiad) by Simon Cropp, used under the MIT license (see [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt)). It is embedded as source so that it can carry local fixes.
+
 `Naiad` is a standalone, dependency-light C# library (Mermaid → SVG) with a Dagre-inspired layout engine for graph diagrams and [Pidgin](https://github.com/benjamin-hodgson/Pidgin) parser combinators per diagram type. Its single public entry point is:
 
 ```csharp
@@ -110,6 +112,6 @@ See **[docs/PUBLISHING.md](docs/PUBLISHING.md)** for the Marketplace publishing 
 
 ## License
 
-[MIT](LICENSE) © Tanuscorp.
+[MIT](LICENSE) © Tanuscorp. The embedded Naiad engine is © Simon Cropp, also under MIT: see [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
 
 Mermaid is a trademark of its respective owners; this project is an independent renderer and is not affiliated with the Mermaid project.
