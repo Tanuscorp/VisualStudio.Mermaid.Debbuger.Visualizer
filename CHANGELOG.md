@@ -16,6 +16,8 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   detector that is now the single source of truth for "is this a Mermaid diagram?".
 - GitHub Actions: a CI workflow (build + engine tests) and a release workflow that
   packages the `.vsix` on tag.
+- `THIRD-PARTY-NOTICES.txt`, in the repository and in the `.vsix`: the copyright notice
+  and MIT license of Naiad, by Simon Cropp, on which the rendering engine is based.
 
 ### Fixed
 

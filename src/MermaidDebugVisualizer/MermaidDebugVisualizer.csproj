@@ -30,6 +30,7 @@
     <!-- Physical copy inside the project cone so VSSDK places it at the vsix root as LICENSE.txt
          (a Link'd file from outside the project cone is not added to the package file list). -->
     <Content Include="LICENSE.txt" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="THIRD-PARTY-NOTICES.txt" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 
   <ItemGroup>
